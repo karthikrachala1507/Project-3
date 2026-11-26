@@ -86,3 +86,5 @@ class ExpenseTracker:
 if __name__ == "__main__":
     tracker = ExpenseTracker()
     tracker.display_ui()
+sum=2+3
+print(sum)
